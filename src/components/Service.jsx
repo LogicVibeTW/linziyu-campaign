@@ -42,15 +42,15 @@ export default function Service() {
           </div>
 
           <div className="action-card reveal">
-            <div className="action-title">想讓子宇聽見你的聲音？</div>
-            <p>分享你關心的議題與需求，讓政策更貼近現場。</p>
+            <div className="action-title">陳情與建議</div>
+            <p>生活上遇到問題、想提建議，或發現需要改善的地方，都歡迎填寫。也可以加入官方 LINE，傳照片給我們。</p>
             <a
               className="btn btn-feedback"
-              href={site.feedbackFormUrl}
+              href={site.petitionFormUrl}
               target="_blank"
               rel="noreferrer"
             >
-              填寫建議
+              填寫陳情
             </a>
           </div>
         </div>

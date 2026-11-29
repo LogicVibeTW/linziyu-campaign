@@ -20,7 +20,7 @@ export default function Hero() {
           </a>
           <a
             className="btn btn-feedback"
-            href={site.feedbackFormUrl}
+            href={site.petitionFormUrl}
             target="_blank"
             rel="noreferrer"
           >

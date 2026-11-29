@@ -20,8 +20,8 @@ export const site = {
   addressHref: "https://www.google.com/maps/search/?api=1&query=220+%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E9%9B%99%E5%8D%81%E8%B7%AF%E4%B8%80%E6%AE%B5+6+%E8%99%9F",
   volunteerFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSe3Z3mSSenV6Ic3uBZLlmBrm2fXevVU27y7wg6MRkVK4foRfA/viewform?embedded=true",
-  feedbackFormUrl: "https://forms.gle/BkXe2N9DrH5TaVfa8",
-  reportFormUrl: "https://forms.gle/FN2fdpPKhmjJse7V9",
+  // 陳情與建議（唯一入口）。議員自建表單完成後，只要換掉這一行網址。
+  petitionFormUrl: "https://forms.gle/BkXe2N9DrH5TaVfa8",
   policiesSheetUrl:
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZwGyQTZvDSGmHScKFtoIQOLeZOaUTEFcpSc0KyH295YbZVD0m7Lejd5W26hWuK8JH5744KNDb6O2P/pub?gid=0&single=true&output=csv",
   appearancesSheetUrl:

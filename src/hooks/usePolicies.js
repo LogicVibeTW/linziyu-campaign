@@ -24,6 +24,9 @@ export function usePolicies() {
         title: row.item_title,
         text: row.item_text,
         order: Number(row.item_order) || 0,
+        status: (row.status || "").trim(),
+        progressNote: (row.progress_note || "").trim(),
+        updated: (row.updated || "").trim(),
       });
     });
 

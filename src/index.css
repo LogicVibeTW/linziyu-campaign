@@ -2146,3 +2146,28 @@ h1 {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== 政見進度標籤 ===== */
+.policy-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.policy-row-head h3 {
+  margin: 0;
+}
+.policy-status {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.policy-status-done { background: #067b74; color: #fff; }
+.policy-status-partial { background: #8ad6cd; color: #0e1a1f; }
+.policy-status-doing { background: #c9973f; color: #0e1a1f; }
+.policy-status-todo { background: #dfe6e9; color: #0e1a1f; }
+.policy-progress {
+  margin-top: 8px;
+  font-size: 14px;
+}
