@@ -2,7 +2,7 @@ import { joinActions, site } from "../data/content";
 
 export default function Join() {
   return (
-    <section className="section alt" id="join">
+    <section className="section" id="join">
       <div className="section-inner">
       <div className="section-head reveal">
         <div className="section-label">加入我們</div>

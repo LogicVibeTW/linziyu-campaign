@@ -35,7 +35,7 @@ export default function Promises() {
   }, [active]);
 
   return (
-    <section className="section alt" id="promises">
+    <section className="section" id="promises">
       <div className="section-inner">
         <div className="section-head reveal">
           <div className="section-label">承諾書</div>

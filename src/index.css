@@ -1992,3 +1992,157 @@ h1 {
     font-size: 34px;
   }
 }
+
+/* ===== 問政與提案 ===== */
+.council-filters {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.council-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.council-filter-label {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.council-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+.council-chip {
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.council-chip:hover {
+  border-color: var(--party-deep);
+}
+.council-chip.is-selected {
+  background: var(--party-deep);
+  border-color: var(--party-deep);
+  color: #fff;
+  font-weight: 700;
+}
+.council-chip:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+.council-count {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.council-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.council-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 16px 30px rgba(11, 24, 33, 0.08);
+  min-width: 0;
+}
+.council-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.council-date {
+  font-weight: 700;
+  color: var(--party-deep);
+  font-size: 13px;
+}
+.council-tag {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(10, 168, 156, 0.12);
+  color: var(--party-deep);
+}
+.council-tag-topic {
+  background: rgba(0, 180, 201, 0.12);
+  color: var(--accent-deep);
+}
+.council-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.council-card p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.council-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--party-deep);
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.council-status-label {
+  color: var(--muted);
+}
+.council-status-value {
+  font-weight: 700;
+  color: var(--party-deep);
+}
+.council-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+.council-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--party-deep);
+}
+.council-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+@media (max-width: 640px) {
+  .council-filter-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .council-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .council-chip {
+    flex: 0 0 auto;
+  }
+  .council-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -32,6 +32,9 @@ export const site = {
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZwGyQTZvDSGmHScKFtoIQOLeZOaUTEFcpSc0KyH295YbZVD0m7Lejd5W26hWuK8JH5744KNDb6O2P/pub?gid=1275843698&single=true&output=csv",
   legalConsultUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSfuFd6S3bj9rQLwH2ja9GO-1NEHIVLcxsFccodr2K60GxTcJg/viewform",
+  // 問政與提案資料來源（「問政」分頁）。
+  // 建好分頁並「發布到網路」後，把該分頁的 gid 填進下方網址的 gid=；留空則顯示「尚無紀錄」。
+  councilSheetUrl: "",
   // 公告彈窗資料來源（公告分頁）
   announcementSheetUrl:
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZwGyQTZvDSGmHScKFtoIQOLeZOaUTEFcpSc0KyH295YbZVD0m7Lejd5W26hWuK8JH5744KNDb6O2P/pub?gid=1845712769&single=true&output=csv",
@@ -49,6 +52,7 @@ export const nav = [
   { label: "關於", href: "#about" },
   { label: "服務", href: "#service" },
   { label: "核心政見", href: "#policies" },
+  { label: "問政", href: "#council" },
   { label: "最新", href: "#updates" },
   { label: "行程", href: "#schedule" },
   { label: "直播", href: "#live" },
@@ -56,6 +60,11 @@ export const nav = [
   { label: "社群", href: "#media" },
   { label: "聯絡", href: "#contact" },
 ];
+
+// 問政篩選：類型與議題的固定清單（試算表請用下拉選單限制，拼字必須一致）
+export const councilTypes = ["質詢", "書面質詢", "提案", "預算審查"];
+export const councilTopics = ["好孕", "安居", "寵物", "教育", "交通", "共融", "外送員友善", "其他"];
+export const councilStatuses = ["已提出", "審議中", "已通過", "已落實", "未通過"];
 
 export const meta = [
   { title: "身分", value: site.role },

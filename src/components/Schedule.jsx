@@ -4,7 +4,7 @@ export default function Schedule() {
   const { schedule, loading, error } = useSchedule();
 
   return (
-    <section className="section alt" id="schedule">
+    <section className="section" id="schedule">
       <div className="section-inner">
       <div className="section-head reveal">
         <div className="section-label">行程</div>
