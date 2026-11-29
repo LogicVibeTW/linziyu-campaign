@@ -4,11 +4,12 @@ export default function Schedule() {
   const { schedule, loading, error } = useSchedule();
 
   return (
-    <section className="section" id="schedule">
+    <section className="section alt" id="schedule">
+      <div className="section-inner">
       <div className="section-head reveal">
         <div className="section-label">行程</div>
         <h2>子宇去哪兒？</h2>
-        <p>公開行程與掃街拜訪地點會公告於此，歡迎現場一起交流。</p>
+        <p>公開行程與活動地點會公告於此，歡迎現場一起交流。</p>
       </div>
 
       {loading && <div className="sheet-status">行程載入中…</div>}
@@ -58,6 +59,7 @@ export default function Schedule() {
           ))}
         </div>
       )}
+      </div>
     </section>
   );
 }

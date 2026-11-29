@@ -55,7 +55,7 @@ export default function Policies() {
   const { categories, loading, error } = usePolicies();
 
   return (
-    <section className="section alt" id="policies">
+    <section className="section" id="policies">
       <div className="section-inner">
         <div className="section-head reveal">
           <div className="section-label">核心政見</div>

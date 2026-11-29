@@ -5,11 +5,11 @@ export default function Live() {
   const { live, loading, error } = useLiveStatus();
 
   return (
-    <section className="section alt" id="live">
+    <section className="section" id="live">
       <div className="section-inner">
         <div className="section-head reveal">
           <div className="section-label">直播</div>
-          <h2>選戰日常</h2>
+          <h2>直播與影片</h2>
           <p>
             子宇開播時，畫面會顯示於此；沒有直播時，可以直接前往
             <a href={site.youtubeUrl} target="_blank" rel="noreferrer">

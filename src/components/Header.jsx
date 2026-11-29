@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { nav } from "../data/content";
 import { useActiveSection } from "../hooks/useActiveSection";
-import CountdownPill from "./CountdownPill";
 
 export default function Header() {
   const ids = nav.map((item) => item.href.replace("#", ""));
@@ -42,9 +41,6 @@ export default function Header() {
             );
           })}
         </nav>
-      </div>
-      <div className="header-right">
-        <CountdownPill />
       </div>
     </header>
   );

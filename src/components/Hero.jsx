@@ -1,16 +1,32 @@
-import { site, meta, candidateNumber } from "../data/content";
+import { site, meta } from "../data/content";
 
 export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-content reveal">
         <div className="eyebrow">
-          {site.party}｜{site.district}議員參選人
+          {site.party}｜{site.role}
         </div>
         <h1>{site.slogan}</h1>
         <p className="lead">{site.lead}</p>
         <div className="cta-row">
-          <a className="btn primary" href="#policies">
+          <a
+            className="btn primary"
+            href={site.legalConsultUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            預約法律諮詢
+          </a>
+          <a
+            className="btn btn-feedback"
+            href={site.feedbackFormUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            陳情建言
+          </a>
+          <a className="btn ghost" href="#policies">
             了解核心政見
           </a>
         </div>
@@ -34,16 +50,13 @@ export default function Hero() {
         <div className="orb orb-1" aria-hidden="true"></div>
         <div className="orb orb-2" aria-hidden="true"></div>
         <div className="portrait-card">
-          <div className="portrait-badge">候選人</div>
-          <div className="number-badge" role="img" aria-label={`候選人號次 ${candidateNumber} 號`}>
-            <span className="number-badge-num">{candidateNumber}</span>
-          </div>
+          <div className="portrait-badge">{site.role}</div>
           <picture>
             <source srcSet="/linziyu.webp" type="image/webp" />
             <img
               className="portrait"
               src="/linziyu.jpg"
-              alt={`${site.name} 候選人照片`}
+              alt={`${site.name} 官方照片`}
               fetchPriority="high"
               decoding="async"
             />
