@@ -36,6 +36,14 @@ export const site = {
   // 建好分頁並「發布到網路」後，把該分頁的 gid 填進下方網址的 gid=；留空則顯示「尚無紀錄」。
   councilSheetUrl:
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZwGyQTZvDSGmHScKFtoIQOLeZOaUTEFcpSc0KyH295YbZVD0m7Lejd5W26hWuK8JH5744KNDb6O2P/pub?gid=1449249805&single=true&output=csv",
+  // 服務處資訊（「服務處」分頁，兩欄：field, value）。留空則只顯示下方預設的地址與電話。
+  officeSheetUrl: "",
+  // 自建陳情表單的後端（Google Apps Script 網頁應用程式網址，結尾是 /exec）。
+  // 留空＝不顯示自建表單，陳情按鈕改連到上面的 Google 表單（petitionFormUrl）。
+  petitionApiUrl: "",
+  // 勾選框旁的個資說明。請團隊依法規確認文字後，才填 petitionApiUrl 啟用表單。
+  petitionConsentText:
+    "我已閱讀並同意：我提供的姓名、聯絡方式、陳情內容與附件，僅用於處理本陳情案件及必要的聯繫。",
   // 公告彈窗資料來源（公告分頁）
   announcementSheetUrl:
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZwGyQTZvDSGmHScKFtoIQOLeZOaUTEFcpSc0KyH295YbZVD0m7Lejd5W26hWuK8JH5744KNDb6O2P/pub?gid=1845712769&single=true&output=csv",
@@ -212,3 +220,19 @@ export const promises = [
       "消防權益承諾書，候選人林子宇簽署，內容為補足消防人力、增加輪休降低工時、保障消防隊員職業安全三項承諾。",
   },
 ];
+
+export const petitionCategories = [
+  "交通",
+  "環境衛生",
+  "公共設施",
+  "治安與消防",
+  "社會福利",
+  "教育",
+  "寵物與動物",
+  "其他",
+];
+
+// 陳情按鈕的去向：有自建表單就捲到頁面內的表單，否則開 Google 表單
+export const petitionLink = site.petitionApiUrl
+  ? { href: "#petition", external: false }
+  : { href: site.petitionFormUrl, external: true };

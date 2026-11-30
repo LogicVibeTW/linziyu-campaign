@@ -1,4 +1,4 @@
-import { site, meta } from "../data/content";
+import { site, meta, petitionLink } from "../data/content";
 
 export default function Hero() {
   return (
@@ -20,9 +20,8 @@ export default function Hero() {
           </a>
           <a
             className="btn btn-feedback"
-            href={site.petitionFormUrl}
-            target="_blank"
-            rel="noreferrer"
+            href={petitionLink.href}
+            {...(petitionLink.external ? { target: "_blank", rel: "noreferrer" } : {})}
           >
             陳情建言
           </a>

@@ -2171,3 +2171,82 @@ h1 {
   margin-top: 8px;
   font-size: 14px;
 }
+
+.office-multiline {
+  white-space: pre-line;
+}
+
+/* ===== 線上陳情表單 ===== */
+.petition {
+  margin-top: 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow: 0 16px 30px rgba(11, 24, 33, 0.08);
+  scroll-margin-top: 90px;
+}
+.petition h3 { margin: 0 0 6px; font-size: 24px; }
+.petition-lead { margin: 0 0 22px; color: var(--muted); }
+.petition-form { display: grid; gap: 18px; }
+.petition-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.petition-field { display: grid; gap: 8px; min-width: 0; font-weight: 700; }
+.petition-field em { font-style: normal; font-weight: 500; font-size: 12px; color: #a13b2f; margin-left: 4px; }
+.petition-field input[type="text"],
+.petition-field input[type="tel"],
+.petition-field input[type="email"],
+.petition-field select,
+.petition-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(12, 24, 30, 0.35);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+}
+.petition-field textarea { resize: vertical; line-height: 1.6; }
+.petition-field input:focus-visible,
+.petition-field select:focus-visible,
+.petition-field textarea:focus-visible,
+.petition-consent input:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+.petition-hint { margin: 0; font-weight: 400; font-size: 14px; color: var(--muted); }
+.petition-file-btn { position: relative; justify-self: start; cursor: pointer; }
+.petition-file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.petition-files { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.petition-files li {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px;
+  font-weight: 400; font-size: 14px; min-width: 0;
+}
+.petition-files li span { overflow-wrap: anywhere; }
+.petition-files button {
+  flex: 0 0 auto; min-height: 44px; padding: 0 12px;
+  border: 0; background: none; color: #a13b2f; font: inherit; font-weight: 700; cursor: pointer;
+}
+.petition-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.petition-consent { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.7; }
+.petition-consent input { width: 24px; height: 24px; flex: 0 0 auto; margin-top: 2px; }
+.petition-actions .btn { min-height: 52px; font-size: 17px; }
+.petition-actions .btn:disabled { opacity: 0.6; cursor: wait; }
+.petition-message:not(:empty) {
+  padding: 12px 16px; border-radius: 12px; background: #fdeceb; color: #8a2a20; font-weight: 600;
+}
+.petition-success { text-align: center; padding: 24px 8px; }
+.petition-success h3 { color: var(--party-deep); }
+.petition-backup { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
+.petition-backup a { color: var(--party-deep); font-weight: 700; margin: 0 4px; }
+@media (max-width: 640px) {
+  .petition { padding: 22px 18px; }
+  .petition-actions .btn { width: 100%; }
+}
