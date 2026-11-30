@@ -40,7 +40,8 @@ export const site = {
   officeSheetUrl: "",
   // 自建陳情表單的後端（Google Apps Script 網頁應用程式網址，結尾是 /exec）。
   // 留空＝不顯示自建表單，陳情按鈕改連到上面的 Google 表單（petitionFormUrl）。
-  petitionApiUrl: "",
+  petitionApiUrl:
+    "https://script.google.com/macros/s/AKfycbwkmtGVNCMExiestBnUMtdmLyZssfMGhHmwo4KU1dcJ7mRjnC-Gmnz2XpgbqLU60T4D/exec",
   // 勾選框旁的個資說明。請團隊依法規確認文字後，才填 petitionApiUrl 啟用表單。
   petitionConsentText:
     "我已閱讀並同意：我提供的姓名、聯絡方式、陳情內容與附件，僅用於處理本陳情案件及必要的聯繫。",
